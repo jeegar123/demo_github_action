@@ -2,8 +2,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 
-import utils.transport
-import utils.session
 def main() -> None:
     output_dir = Path("generated")
     output_dir.mkdir(parents=True, exist_ok=True)
